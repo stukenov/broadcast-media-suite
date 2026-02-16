@@ -1,0 +1,16 @@
+[project]
+name = "broadcast-media-suite"
+version = "1.0.0"
+description = "Comprehensive desktop application suite for broadcast and media management"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+keywords = ["media", "broadcast", "tv", "contract", "schedule", "asset-management", "social-media"]
+authors = [
+    {name = "Saken Tukenov", email = "stukenov@users.noreply.github.com"}
+]
+
+[project.urls]
+Homepage = "https://github.com/stukenov/broadcast-media-suite"
+Repository = "https://github.com/stukenov/broadcast-media-suite"
